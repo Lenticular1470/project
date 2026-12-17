@@ -13,7 +13,7 @@ app.use(express.json());
 app.get("/", (req, res) => {
     res.send("Attendance Tracker Backend is running!");
 });
-
+app.use("/api/v1/students", require("./routes/studentRoutes"));
 const startServer = async () => {
     await connectDB();
 
