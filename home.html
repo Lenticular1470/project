@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="css/portal.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <h2> Attendance Tracker</h2>
+
+    <div>
+        <a href="#about" class="logout">About</a>
+        <a href="index.html" class="logout"
+           onclick="logoutStudent()">Logout</a>
+    </div>
+</nav>
+
+    <main class="dashboard-container">
+
+        <div class="welcome-section">
+            <h1>Hello, Student!</h1>
+            <p>Your attendance, your responsibility. Stay on track!</p>
+
+            <p class="roll-display">
+                Roll Number: <span id="studentRoll"></span>
+            </p>
+        </div>
+
+        <h2 class="section-heading">Choose Your Activity</h2>
+
+        <div class="options-container">
+
+            <!-- Weekly Calculation Card -->
+            <div class="option-card weekly-card">
+
+                <div class="card-icon"></div>
+
+                <h2>Weekly Calculation</h2>
+
+                <p>
+                    Track your weekly attendance
+                    and calculate your attendance percentage.
+                </p>
+
+                <button onclick="openWeekly()">
+                    Explore Weekly →
+                </button>
+
+            </div>
+
+            <!-- Monthly Prediction Card -->
+            <div class="option-card monthly-card">
+
+                <div class="card-icon"></div>
+
+                <h2>Monthly Prediction</h2>
+
+                <p>
+                    Check your subject-wise attendance,
+                    shortage and eligibility.
+                </p>
+
+                <button onclick="openMonthly()">
+                    Explore Monthly →
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+
+            <h2>About Attendance Tracker</h2>
+
+            <p>
+                Attendance Tracker helps students monitor
+                their attendance, understand attendance shortages
+                and plan their classes effectively.
+            </p>
+
+            <p>
+                Our goal is to help students maintain the
+                required attendance percentage and avoid detention.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/portal.js"></script>
+
+</body>
+</html>

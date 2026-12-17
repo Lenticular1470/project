@@ -1,0 +1,296 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* LOGIN PAGE */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background: linear-gradient(135deg, #142d4e, #3478a8);
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    animation: appear 0.7s ease;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.login-card h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #173b60;
+}
+
+.subtitle {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.login-card label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #3478a8;
+    box-shadow: 0 0 5px rgba(52, 120, 168, 0.3);
+}
+
+.login-card button,
+.option-card button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #245b85;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover,
+.option-card button:hover {
+    background: #163d60;
+    transform: translateY(-3px);
+}
+
+.footer-text {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* DASHBOARD NAVBAR */
+
+.navbar {
+    background: #173b60;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 21px;
+}
+
+.logout {
+    color: white;
+    text-decoration: none;
+    background: #3478a8;
+    padding: 10px 18px;
+    border-radius: 7px;
+}
+
+.logout:hover {
+    background: #4b91c2;
+}
+
+/* DASHBOARD */
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.welcome-section {
+    margin-bottom: 40px;
+}
+
+.welcome-section h1 {
+    font-size: 32px;
+    color: #173b60;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.roll-display {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* ACTIVITY CARDS */
+
+.section-heading {
+    margin-bottom: 25px;
+    color: #173b60;
+}
+
+.options-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.option-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.option-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.option-card h2 {
+    color: #173b60;
+    margin-bottom: 15px;
+}
+
+.option-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    margin-top: 50px;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    border-left: 5px solid #3478a8;
+}
+
+.about-section h2 {
+    color: #173b60;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* WEEKLY PLACEHOLDER */
+
+.placeholder-card {
+    background: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.placeholder-card h2 {
+    color: #173b60;
+    margin-bottom: 15px;
+}
+
+.placeholder-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #245b85;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .options-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 16px 5%;
+    }
+
+    .navbar h2 {
+        font-size: 17px;
+    }
+
+    .dashboard-container {
+        margin: 25px auto;
+    }
+
+    .welcome-section h1 {
+        font-size: 26px;
+    }
+
+    .option-card {
+        padding: 25px;
+    }
+
+}
